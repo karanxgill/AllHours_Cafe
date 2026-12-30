@@ -46,4 +46,3 @@ The menu is managed through the admin dashboard. An admin account is required to
 npm run build
 npm run typecheck
 ```
-For preview deployments, configure the matching preview API origin and add the preview frontend origin to the API project's comma-separated `WEB_ORIGIN` value. Keep preview and production database settings separate.
